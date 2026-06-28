@@ -2,6 +2,8 @@
 
 Date range picker interface for Directus. It stores a start and end date in a JSON field and renders a Directus-styled calendar UI powered by [reka-ui](https://reka-ui.com/) `DateRangePickerRoot`.
 
+![Date Range Picker interface screenshot](./screenshot.png)
+
 ## Features
 
 - Select a date range from a popup calendar

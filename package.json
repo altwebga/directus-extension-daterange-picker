@@ -4,6 +4,14 @@
   "description": "Date range picker interface for Directus JSON fields.",
   "license": "MIT",
   "icon": "date_range",
+  "homepage": "https://github.com/altwebga/directus-extension-daterange-picker#readme",
+  "bugs": {
+    "url": "https://github.com/altwebga/directus-extension-daterange-picker/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/altwebga/directus-extension-daterange-picker.git"
+  },
   "keywords": [
     "directus",
     "directus-extension",
@@ -15,7 +23,8 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "screenshot.png"
   ],
   "directus:extension": {
     "type": "interface",
