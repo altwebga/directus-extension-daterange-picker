@@ -1,21 +1,32 @@
 {
   "name": "directus-extension-daterange-picker",
   "version": "1.0.0",
-  "description": "Date range picker interface for Directus — select start/end by dragging mouse over calendar",
+  "description": "Date range picker interface for Directus JSON fields.",
+  "license": "MIT",
+  "icon": "date_range",
   "keywords": [
     "directus",
     "directus-extension",
-    "directus-custom-interface"
+    "directus-custom-interface",
+    "date-range",
+    "datepicker",
+    "calendar"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
   ],
   "directus:extension": {
     "type": "interface",
     "path": "dist/index.js",
     "source": "src/index.ts",
-    "host": "^10.0.0"
+    "host": "^12.0.0"
   },
   "scripts": {
     "build": "directus-extension build",
-    "dev": "directus-extension build --watch"
+    "dev": "directus-extension build --watch",
+    "prepublishOnly": "npm run build"
   },
   "devDependencies": {
     "@directus/extensions-sdk": "^12.0.0",

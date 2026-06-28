@@ -33,7 +33,31 @@ This extension is built with the Directus Extensions SDK 12 and is intended for 
 
 ## Installation
 
-Build the extension and copy it into your Directus extensions directory.
+### Directus Marketplace
+
+Once the package is published and indexed by the Directus Extensions Registry, install it from the Directus Marketplace in your project settings.
+
+Search for:
+
+```text
+directus-extension-daterange-picker
+```
+
+Restart Directus after installation if your deployment does not restart automatically.
+
+### npm
+
+Install the package in your Directus project:
+
+```bash
+npm install directus-extension-daterange-picker
+```
+
+Restart Directus so it can discover the interface.
+
+### Manual Installation
+
+Build the extension and copy it into your Directus extensions directory:
 
 ```bash
 npm install
@@ -51,6 +75,30 @@ extensions/
 ```
 
 After copying the extension, restart Directus so it can discover the interface.
+
+## Publishing
+
+Before publishing a new release:
+
+```bash
+npm run build
+npm pack --dry-run
+```
+
+The packed package should include:
+
+- `dist/index.js`
+- `README.md`
+- `LICENSE`
+- `package.json`
+
+Publish to npm:
+
+```bash
+npm publish --access public
+```
+
+The Directus Extensions Registry indexes npm packages periodically. After indexing, the latest published version should appear in the Directus Marketplace.
 
 ## Field Setup
 
